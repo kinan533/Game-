@@ -1,0 +1,19 @@
+GARAGE EMPIRE 5.1 — FIXES & REAL CAR PHOTOS
+
+1. Real photographs added for BMW M5 E39, Mercedes E55 AMG, Toyota Supra MK4, Nissan Skyline R34, Audi RS6, Porsche 911 GT3, Lamborghini Aventador and McLaren Senna.
+2. Added fallback car illustration if a remote image cannot load.
+3. Added photo authors and licenses in PHOTO_CREDITS.txt.
+4. Fixed a serious market exploit: a purchased market listing is removed immediately, preventing repeated purchases of the same listing.
+5. Rebalanced job expenses: total costs include consumables and labor/overhead; low-quality work can now lose money.
+6. Reduced the tools upgrade payout multiplier.
+7. Advertising can no longer be treated as guaranteed profit; the lead job has meaningful operating costs.
+8. Reworked car resale pricing with condition, hidden faults, restoration, commission and showroom effects.
+9. Both single and bulk sales now use the same sale calculation.
+10. Reduced the resale uplift from repainting so painting is not a money-printing action.
+11. Added debt and a growing credit limit; daily expenses can create debt, income pays debt first, and interest is charged each day.
+12. All paid actions check available cash plus remaining credit.
+13. Added an anti-rollback check using a separate local bank ledger to block re-importing an older save in the same browser profile.
+14. Added debt and available credit to statistics and the cash summary.
+15. Bumped the service-worker cache to 5.1.0.
+
+NOTE: This is a client-side single-player game. A determined user can still edit browser storage or clear local data; fully tamper-proof money requires a server-authoritative account.
