@@ -3,152 +3,142 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
-<meta name="theme-color" content="#10151d">
-<title>GARAGE EMPIRE</title>
+<meta name="theme-color" content="#0b1118">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Garage Empire">
+<meta name="description" content="Бесплатный автомобильный бизнес-симулятор. Покупай, ремонтируй и продавай машины, развивай свою мастерскую.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<title>Garage Empire — Автомобильная империя</title>
 <style>
-:root{--bg:#0d1219;--panel:#171f2a;--panel2:#202b39;--line:#2b3949;--text:#edf3fa;--muted:#91a0b2;--gold:#ffc45b;--green:#69d6a0;--red:#ff7777;--blue:#77baff}
-*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;min-height:100%;overscroll-behavior:none}
-body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);background:radial-gradient(ellipse at 50% -10%,#253448 0%,#111923 45%,#0b1016 100%);-webkit-tap-highlight-color:transparent}
-button{font:inherit;color:inherit;border:0;cursor:pointer} .app{max-width:560px;margin:0 auto;padding:14px 14px 92px}
-.top{display:flex;justify-content:space-between;align-items:center;margin:5px 2px 14px}.brand{font-weight:900;letter-spacing:1.6px;font-size:15px}.brand span{color:var(--gold)}.day{font-size:11px;color:var(--muted);background:#1b2633;padding:7px 10px;border:1px solid var(--line);border-radius:20px}
-.moneybar{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}.stat{background:linear-gradient(145deg,#202c3b,#151e28);border:1px solid var(--line);border-radius:15px;padding:12px}.stat small{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:1px}.stat strong{display:block;font-size:21px;margin-top:3px;letter-spacing:-.5px}.stat .sub{font-size:10px;color:var(--green);margin-top:3px}
-.hero{background:linear-gradient(130deg,#26394a,#172431 65%,#18202b);border:1px solid #34495c;border-radius:20px;padding:15px;position:relative;overflow:hidden;margin-bottom:12px;min-height:162px}
-.hero:after{content:"";position:absolute;width:190px;height:110px;right:-20px;bottom:2px;background:radial-gradient(ellipse,#f3a83c25,transparent 70%);pointer-events:none}
-.herohead{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}.herohead b{font-size:14px}.level{font-size:10px;color:var(--gold);background:#3b3020;border:1px solid #69502c;padding:5px 8px;border-radius:20px}
-.garage-art{height:92px;display:flex;align-items:end;justify-content:center;position:relative;z-index:1}
-.car{width:205px;height:68px;position:relative;filter:drop-shadow(0 9px 5px #0008)}
-.car .body{position:absolute;bottom:11px;left:8px;width:188px;height:34px;background:linear-gradient(180deg,#e5a84e,#9b5729);border-radius:40px 58px 15px 15px;transform:skewX(-7deg);border:1px solid #ffd28b}
-.car .roof{position:absolute;bottom:37px;left:56px;width:91px;height:31px;background:linear-gradient(140deg,#8da5b6,#31485a);clip-path:polygon(20% 0,78% 0,100% 100%,0 100%);border:1px solid #c6d9e7}
-.car .window{position:absolute;bottom:42px;left:66px;width:68px;height:19px;background:linear-gradient(130deg,#a8d2e8,#3c5a70);clip-path:polygon(18% 0,75% 0,100% 100%,0 100%)}
-.wheel{position:absolute;bottom:0;width:31px;height:31px;border-radius:50%;background:#090d12;border:5px solid #677585;box-shadow:inset 0 0 0 3px #1a2530}.w1{left:34px}.w2{right:29px}
-.herofoot{display:flex;justify-content:space-between;align-items:center;color:#b5c3d0;font-size:10px;position:relative;z-index:1}
-.progress{height:5px;background:#0d141d;border-radius:9px;overflow:hidden;margin-top:7px}.progress i{display:block;height:100%;background:linear-gradient(90deg,#e9a43c,#ffdb8a);border-radius:9px}
-.section{display:flex;justify-content:space-between;align-items:center;margin:17px 2px 9px}.section h2{font-size:14px;margin:0;letter-spacing:.2px}.section span{font-size:10px;color:var(--muted)}
-.card{background:linear-gradient(145deg,#1b2633,#151d27);border:1px solid var(--line);border-radius:16px;padding:13px;margin-bottom:9px}
-.job{display:flex;gap:12px;align-items:center}.caricon{width:58px;height:49px;flex-shrink:0;border-radius:12px;background:linear-gradient(145deg,#34485a,#1a2835);display:grid;place-items:center;font-size:28px}
-.jobmain{flex:1;min-width:0}.jobmain b{font-size:13px;display:block}.jobmain small{color:var(--muted);font-size:10px;display:block;margin-top:4px;line-height:1.4}.reward{text-align:right;font-size:12px;color:var(--green);font-weight:800;white-space:nowrap}.reward small{display:block;color:var(--muted);font-size:9px;font-weight:500;margin-top:4px}
-.action{background:linear-gradient(180deg,#ffcf78,#e9a743);color:#24190b;font-weight:900;font-size:11px;padding:10px 12px;border-radius:10px;margin-top:10px;width:100%;box-shadow:0 3px 0 #9c6426}
-.action:disabled{opacity:.42;box-shadow:none}.secondary{background:#263545;color:#dce8f4;border:1px solid #3b5064;box-shadow:none}.green{background:linear-gradient(180deg,#8ce7b9,#4fb985);box-shadow:0 3px 0 #286c4b}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.upgrade{background:linear-gradient(145deg,#1d2937,#151e28);border:1px solid var(--line);border-radius:15px;padding:12px;min-height:120px}.upgrade .emoji{font-size:23px}.upgrade b{display:block;font-size:12px;margin:7px 0 3px}.upgrade small{display:block;color:var(--muted);font-size:10px;line-height:1.4;min-height:28px}.upgrade button{margin-top:8px;width:100%;padding:8px;border-radius:9px;background:#2c3c4d;color:#eaf3fb;font-size:10px;font-weight:800}.upgrade button:disabled{opacity:.4}
-.tabs{position:fixed;bottom:0;left:0;right:0;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:#0e151eec;backdrop-filter:blur(16px);border-top:1px solid #293747;display:flex;justify-content:center;z-index:10}.tabrow{width:100%;max-width:560px;display:grid;grid-template-columns:repeat(4,1fr);gap:5px}.tab{background:transparent;color:#8192a5;padding:7px 3px;border-radius:11px;font-size:9px}.tab .ico{display:block;font-size:18px;margin-bottom:3px}.tab.active{background:#243345;color:var(--gold)}
-.page{display:none}.page.active{display:block}
-.toast{position:fixed;top:calc(10px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);background:#263747;border:1px solid #587086;color:white;padding:10px 15px;border-radius:12px;font-size:12px;z-index:30;box-shadow:0 8px 25px #0008;opacity:0;pointer-events:none;transition:.25s;white-space:nowrap}.toast.show{opacity:1;top:calc(18px + env(safe-area-inset-top))}
-.listrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;border-bottom:1px solid #293544}.listrow:last-child{border:0}.listrow b{font-size:12px}.listrow small{display:block;color:var(--muted);font-size:10px;margin-top:3px}.pill{font-size:10px;border-radius:20px;padding:5px 8px;background:#253747;color:var(--blue);white-space:nowrap}
-.empty{text-align:center;padding:22px 10px;color:var(--muted);font-size:12px;line-height:1.6}
-.notice{color:var(--muted);font-size:10px;line-height:1.5;text-align:center;margin:15px 6px}
-@media(min-width:520px){.app{padding-top:20px}.hero{min-height:175px}.garage-art{height:105px}}
+:root{color-scheme:dark;--bg:#0b1118;--surface:#121c27;--surface2:#192634;--surface3:#223345;--stroke:#2a3b4d;--text:#f0f5fa;--muted:#91a2b4;--gold:#f3b75b;--gold2:#ffda91;--green:#63d5a0;--red:#ff7b78;--blue:#82bdff;--r:18px;--shadow:0 12px 30px #0004}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overscroll-behavior-y:contain;-webkit-tap-highlight-color:transparent}body{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);background:radial-gradient(ellipse at 50% -18%,#263b50 0,#111c28 42%,#0b1118 78%)}button,input{font:inherit}button{border:0;color:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}.app{width:min(100%,600px);margin:0 auto;padding:12px 14px calc(105px + env(safe-area-inset-bottom))}.top{display:flex;align-items:center;justify-content:space-between;margin:3px 2px 13px}.brand{font-weight:950;letter-spacing:1.6px;font-size:14px}.brand em{font-style:normal;color:var(--gold)}.day-chip{font-size:10px;letter-spacing:.5px;color:#c5d2de;background:#182635;border:1px solid var(--stroke);border-radius:30px;padding:8px 11px}.wallet{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}.wallet-card{background:linear-gradient(145deg,#1d2b3a,#121c27);border:1px solid var(--stroke);border-radius:15px;padding:11px 13px;min-width:0}.wallet-card small{display:block;color:var(--muted);font-size:9px;text-transform:uppercase;letter-spacing:1.1px}.wallet-card strong{display:block;font-size:21px;letter-spacing:-.7px;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wallet-card .hint{font-size:9px;color:var(--green);margin-top:3px}.hero{position:relative;overflow:hidden;border:1px solid #40566c;border-radius:22px;background:linear-gradient(132deg,#2b4053,#182737 58%,#18212c);padding:14px 15px 12px;box-shadow:var(--shadow);margin-bottom:13px}.hero:before{content:"";position:absolute;width:250px;height:130px;right:-60px;bottom:-45px;background:radial-gradient(ellipse,#f4b65b25,transparent 70%)}.hero-head{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}.hero-head b{font-size:12px;letter-spacing:1px}.level-pill{background:#403321;color:var(--gold2);border:1px solid #73552e;padding:5px 9px;border-radius:30px;font-size:9px;font-weight:800}.hero-car{height:112px;display:grid;place-items:center;position:relative;z-index:1}.hero-car svg{width:min(92%,350px);height:auto;filter:drop-shadow(0 13px 9px #0007)}.hero-meta{display:flex;justify-content:space-between;color:#c0ccd8;font-size:9px;position:relative;z-index:1}.xp-track{height:5px;background:#0d1721;border-radius:9px;margin-top:7px;overflow:hidden}.xp-track i{height:100%;display:block;background:linear-gradient(90deg,#d99038,#ffdc91);border-radius:9px;transition:width .3s}.section-head{display:flex;align-items:center;justify-content:space-between;margin:17px 2px 9px}.section-head h2{font-size:14px;margin:0;letter-spacing:.1px}.section-head span{font-size:9px;color:var(--muted)}.page{display:none;animation:fade .18s ease}.page.active{display:block}@keyframes fade{from{opacity:.55;transform:translateY(3px)}to{opacity:1;transform:none}}.card{background:linear-gradient(145deg,#192634,#121c27);border:1px solid var(--stroke);border-radius:var(--r);padding:13px;margin-bottom:9px}.job-row,.car-row{display:flex;align-items:center;gap:11px;min-width:0}.tile-icon{width:53px;height:49px;flex-shrink:0;display:grid;place-items:center;border-radius:13px;background:linear-gradient(145deg,#34495d,#1b2b3b);font-size:25px;border:1px solid #3c5268}.item-main{flex:1;min-width:0}.item-main b{display:block;font-size:12px;line-height:1.25}.item-main small{display:block;color:var(--muted);font-size:9px;line-height:1.45;margin-top:4px}.amount{text-align:right;font-size:12px;font-weight:850;color:var(--green);white-space:nowrap}.amount small{display:block;color:var(--muted);font-size:9px;font-weight:500;margin-top:4px}.btn{width:100%;min-height:41px;margin-top:10px;border-radius:11px;background:linear-gradient(180deg,#ffda91,#e9a744);color:#271a09;font-size:10px;font-weight:950;letter-spacing:.35px;box-shadow:0 3px 0 #9b652b}.btn:disabled{opacity:.4;box-shadow:none;cursor:not-allowed}.btn.secondary{background:#27394b;color:#e5edf5;border:1px solid #3a5269;box-shadow:none}.btn.good{background:linear-gradient(180deg,#8de9bd,#50bd87);color:#092418;box-shadow:0 3px 0 #286d4b}.btn.danger{background:#42282c;color:#ffc2bf;border:1px solid #704044;box-shadow:none}.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.mini-card{background:linear-gradient(145deg,#1c2a38,#131e29);border:1px solid var(--stroke);border-radius:16px;padding:12px;min-height:126px}.mini-card .emoji{font-size:22px}.mini-card b{display:block;font-size:11px;margin:6px 0 3px}.mini-card small{display:block;color:var(--muted);font-size:9px;line-height:1.45;min-height:27px}.mini-card button{width:100%;margin-top:8px;padding:9px 5px;border-radius:9px;background:#2c4053;color:#e6f0fa;font-size:9px;font-weight:850}.mini-card button:disabled{opacity:.4}.tabs-wrap{position:fixed;bottom:0;left:0;right:0;z-index:20;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:#0d151eeb;backdrop-filter:blur(18px);border-top:1px solid #293a4b}.tabs{width:min(100%,600px);margin:auto;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}.tab{background:transparent;color:#8294a8;border-radius:12px;padding:7px 2px;min-height:53px;font-size:8px;font-weight:700}.tab .ico{display:block;font-size:18px;margin-bottom:3px}.tab.active{background:#243649;color:var(--gold2)}.tab:active,.btn:active{transform:translateY(1px)}.pill{font-size:9px;padding:5px 8px;border-radius:30px;background:#25394b;color:var(--blue);white-space:nowrap}.listrow{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:10px 0;border-bottom:1px solid #2a3948}.listrow:last-child{border:0}.listrow b{font-size:10px}.listrow small{display:block;color:var(--muted);font-size:9px;margin-top:3px}.muted{color:var(--muted)}.empty{text-align:center;padding:22px 10px;color:var(--muted);font-size:11px;line-height:1.6}.callout{background:#202f3e;border:1px solid #3a5064;border-radius:14px;padding:11px 12px;color:#d4e0ea;font-size:10px;line-height:1.5;margin-bottom:10px}.callout strong{color:var(--gold2)}.progress{height:6px;background:#0b141e;border-radius:10px;overflow:hidden;margin-top:7px}.progress i{height:100%;display:block;background:linear-gradient(90deg,#52b987,#a0edc3)}.toast{position:fixed;z-index:40;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translate(-50%,-12px);opacity:0;pointer-events:none;background:#26394b;border:1px solid #5b748a;color:#fff;padding:11px 15px;border-radius:12px;font-size:11px;box-shadow:var(--shadow);transition:.22s;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.modal-back{position:fixed;inset:0;background:#0009;z-index:30;display:none;align-items:flex-end;justify-content:center;padding:14px}.modal-back.show{display:flex}.modal{width:min(100%,560px);max-height:82dvh;overflow:auto;background:#172431;border:1px solid #41576b;border-radius:22px 22px 17px 17px;padding:18px;box-shadow:0 20px 70px #0009}.modal h3{margin:0 0 8px;font-size:16px}.modal p{font-size:11px;color:#b1bfcc;line-height:1.55}.modal-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.modal-actions .btn{margin-top:8px}.toast,.btn,.tab{user-select:none;-webkit-user-select:none}.small-note{text-align:center;font-size:9px;line-height:1.5;color:#75879a;margin:13px 4px}.hidden{display:none!important}.achievement{display:flex;align-items:center;gap:9px;padding:9px 0;border-bottom:1px solid #2a3948}.achievement:last-child{border:0}.achievement .medal{font-size:20px}.achievement b{font-size:10px}.achievement small{display:block;font-size:9px;color:var(--muted);margin-top:3px}.settings-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.settings-actions .btn{margin-top:0}
+@media(min-width:520px){.app{padding-top:18px}.hero-car{height:128px}.wallet-card strong{font-size:23px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="app">
- <div class="top"><div class="brand">GARAGE <span>EMPIRE</span></div><div class="day" id="day">ДЕНЬ 1 · ПОНЕДЕЛЬНИК</div></div>
- <div class="moneybar">
-  <div class="stat"><small>Баланс</small><strong id="money">₽ 12 000</strong><div class="sub" id="income">Твой первый бизнес</div></div>
-  <div class="stat"><small>Репутация</small><strong id="rep">★ 1.0</strong><div class="sub" id="xp">Уровень 1 · 0 XP</div></div>
+ <header class="top"><div class="brand">GARAGE <em>EMPIRE</em></div><div class="day-chip" id="dayChip">ДЕНЬ 1 · ПОНЕДЕЛЬНИК</div></header>
+ <div class="wallet">
+  <div class="wallet-card"><small>Деньги компании</small><strong id="cash">₽ 25 000</strong><div class="hint" id="cashHint">Начальный капитал</div></div>
+  <div class="wallet-card"><small>Репутация</small><strong id="rep">★ 1.0</strong><div class="hint" id="levelText">Уровень 1 · 0 XP</div></div>
  </div>
- <div class="hero">
-  <div class="herohead"><b>ТВОЙ ГАРАЖ</b><span class="level" id="level">УРОВЕНЬ 1</span></div>
-  <div class="garage-art"><div class="car"><div class="body"></div><div class="roof"></div><div class="window"></div><div class="wheel w1"></div><div class="wheel w2"></div></div></div>
-  <div class="herofoot"><span id="garageInfo">1 рабочее место · 0 машин</span><span id="xpText">0 / 100 XP</span></div>
-  <div class="progress"><i id="xpBar" style="width:0%"></i></div>
- </div>
-
- <section id="home" class="page active">
-  <div class="section"><h2>Заказы дня</h2><span id="jobsLeft">3 доступны</span></div>
-  <div id="jobs"></div>
-  <div class="section"><h2>Быстрые действия</h2><span>Развивай мастерскую</span></div>
-  <div class="grid">
-   <div class="upgrade"><div class="emoji">🧰</div><b>Экспресс-диагностика</b><small>Проведи диагностику и получи небольшой доход.</small><button onclick="diagnose()">ПРОВЕСТИ · ₽ 450</button></div>
-   <div class="upgrade"><div class="emoji">📣</div><b>Реклама</b><small>Привлеки новых клиентов и открой дополнительные заказы.</small><button onclick="advertise()">ЗАПУСТИТЬ · ₽ 900</button></div>
-  </div>
+ <section class="hero">
+  <div class="hero-head"><b>ГЛАВНАЯ МАСТЕРСКАЯ</b><span class="level-pill" id="levelPill">УРОВЕНЬ 1</span></div>
+  <div class="hero-car"><svg viewBox="0 0 420 150" role="img" aria-label="Иллюстрация спортивного автомобиля в гараже"><defs><linearGradient id="paint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd58a"/><stop offset=".48" stop-color="#d68b39"/><stop offset="1" stop-color="#8d4b22"/></linearGradient><linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8f1ff"/><stop offset="1" stop-color="#48677e"/></linearGradient></defs><ellipse cx="211" cy="128" rx="172" ry="13" fill="#07101a" opacity=".7"/><path d="M52 105 Q65 83 105 78 L142 42 Q155 28 185 27 L254 28 Q280 29 302 57 L339 69 Q369 75 376 101 L370 116 L49 116Z" fill="url(#paint)" stroke="#ffdb9e" stroke-width="2"/><path d="M151 44 Q164 33 188 33 L251 34 Q271 35 289 61 L132 69Z" fill="url(#glass)" stroke="#a9c5d7" stroke-width="2"/><path d="M207 34 L207 65" stroke="#31495d" stroke-width="3"/><path d="M80 89 L121 82 L116 91 L72 98Z" fill="#fff0c8"/><path d="M326 79 L357 91 L363 98 L330 94Z" fill="#f58a6d"/><path d="M118 103 L310 103" stroke="#713c21" stroke-width="3" opacity=".8"/><circle cx="116" cy="111" r="26" fill="#0a1018" stroke="#667b8d" stroke-width="6"/><circle cx="116" cy="111" r="12" fill="#aebdca"/><circle cx="116" cy="111" r="5" fill="#3a4b5c"/><circle cx="319" cy="111" r="26" fill="#0a1018" stroke="#667b8d" stroke-width="6"/><circle cx="319" cy="111" r="12" fill="#aebdca"/><circle cx="319" cy="111" r="5" fill="#3a4b5c"/><path d="M175 83 L267 83" stroke="#ffe0a6" stroke-width="2" opacity=".7"/></svg></div>
+  <div class="hero-meta"><span id="garageMeta">1 пост · 0 автомобилей</span><span id="xpMeta">0 / 100 XP</span></div><div class="xp-track"><i id="xpBar" style="width:0%"></i></div>
  </section>
 
- <section id="market" class="page">
-  <div class="section"><h2>Автомобильный рынок</h2><span>Покупай выгодно</span></div>
-  <div class="card"><b style="font-size:13px">🚘 Машины на продаже</b><p style="font-size:10px;color:var(--muted);margin:5px 0 0">Покупай автомобили, ремонтируй и продавай дороже. Чем выше репутация, тем интереснее предложения.</p></div>
-  <div id="marketCars"></div>
-  <div class="section"><h2>Твой автопарк</h2><span id="ownedCount">0 машин</span></div>
-  <div id="ownedCars"></div>
- </section>
+ <main>
+  <section id="home" class="page active">
+   <div class="section-head"><h2>Заказы клиентов</h2><span id="jobsMeta">3 заказа сегодня</span></div><div id="jobsList"></div>
+   <div class="section-head"><h2>Действия владельца</h2><span>Быстрый доход</span></div>
+   <div class="two-grid">
+    <div class="mini-card"><div class="emoji">🧪</div><b>Экспресс-диагностика</b><small>Проверь автомобиль и заработай на услуге.</small><button id="diagnoseBtn" onclick="diagnose()">ПРОВЕСТИ · ₽ 450</button></div>
+    <div class="mini-card"><div class="emoji">📣</div><b>Реклама мастерской</b><small>Привлеки дополнительного клиента.</small><button id="adBtn" onclick="advertise()">ЗАПУСТИТЬ · ₽ 900</button></div>
+   </div>
+   <div class="section-head"><h2>Цель на сегодня</h2><span>Ежедневный план</span></div><div class="card" id="dailyGoal"></div>
+  </section>
 
- <section id="upgrade" class="page">
-  <div class="section"><h2>Развитие гаража</h2><span>Инвестируй в будущее</span></div>
-  <div id="upgrades" class="grid"></div>
-  <div class="section"><h2>Персонал</h2><span>Автоматизируй работу</span></div>
-  <div id="staff"></div>
- </section>
+  <section id="market" class="page">
+   <div class="section-head"><h2>Автомобильный рынок</h2><span>Обновляется каждый день</span></div>
+   <div class="callout"><strong>Совет:</strong> покупай автомобили с запасом на ремонт. После восстановления их рыночная стоимость растёт. Вместимость стоянки зависит от уровня гаража.</div>
+   <div id="marketList"></div>
+   <div class="section-head"><h2>Твоя стоянка</h2><span id="ownedMeta">0 автомобилей</span></div><div id="ownedList"></div>
+  </section>
 
- <section id="profile" class="page">
-  <div class="section"><h2>Статистика бизнеса</h2><span>Твой путь</span></div>
-  <div class="card" id="stats"></div>
-  <div class="section"><h2>Достижения</h2><span>Цели владельца</span></div>
-  <div class="card" id="achievements"></div>
-  <button class="action secondary" onclick="saveGame()">СОХРАНИТЬ ПРОГРЕСС</button>
-  <button class="action secondary" onclick="resetGame()" style="margin-top:8px">НАЧАТЬ ЗАНОВО</button>
-  <p class="notice">Прогресс автоматически сохраняется на этом устройстве. Игра работает без регистрации и без рекламы.</p>
- </section>
+  <section id="workshop" class="page">
+   <div class="section-head"><h2>Модернизация</h2><span>Инвестиции в рост</span></div><div class="callout">Улучшения действуют постоянно. Некоторые из них открывают новые возможности и повышают прибыль.</div><div id="upgradeList" class="two-grid"></div>
+   <div class="section-head"><h2>Команда</h2><span>Люди — главный актив</span></div><div id="staffList"></div>
+  </section>
+
+  <section id="company" class="page">
+   <div class="section-head"><h2>Компания</h2><span>Финансовый отчёт</span></div><div class="card" id="statsList"></div>
+   <div class="section-head"><h2>Достижения</h2><span id="achievementCount">0 открыто</span></div><div class="card" id="achievementList"></div>
+   <div class="section-head"><h2>Управление сохранением</h2><span>Данные на устройстве</span></div><div class="card"><p class="muted" style="font-size:10px;line-height:1.5;margin:0 0 11px">Игра сохраняется автоматически в этом браузере. Экспортируй резервную копию перед очисткой истории или сменой устройства.</p><div class="settings-actions"><button class="btn secondary" onclick="exportSave()">ЭКСПОРТ СОХРАНЕНИЯ</button><button class="btn secondary" onclick="document.getElementById('importFile').click()">ИМПОРТ СОХРАНЕНИЯ</button></div><input id="importFile" class="hidden" type="file" accept="application/json,.json" onchange="importSave(event)"><button class="btn danger" onclick="resetGame()">СБРОСИТЬ ПРОГРЕСС</button></div>
+   <p class="small-note">GARAGE EMPIRE · версия 2.0 · Бесплатно · Без рекламы · Без покупок</p>
+  </section>
+ </main>
 </div>
-<div class="tabs"><div class="tabrow">
- <button class="tab active" data-tab="home" onclick="tab('home',this)"><span class="ico">🏠</span>ГАРАЖ</button>
- <button class="tab" data-tab="market" onclick="tab('market',this)"><span class="ico">🚗</span>РЫНОК</button>
- <button class="tab" data-tab="upgrade" onclick="tab('upgrade',this)"><span class="ico">🔧</span>УЛУЧШЕНИЯ</button>
- <button class="tab" data-tab="profile" onclick="tab('profile',this)"><span class="ico">👤</span>ПРОФИЛЬ</button>
-</div></div>
-<div class="toast" id="toast"></div>
+<nav class="tabs-wrap" aria-label="Основная навигация"><div class="tabs">
+ <button class="tab active" data-tab="home" onclick="showTab('home',this)"><span class="ico">🏠</span>ГАРАЖ</button>
+ <button class="tab" data-tab="market" onclick="showTab('market',this)"><span class="ico">🚘</span>РЫНОК</button>
+ <button class="tab" data-tab="workshop" onclick="showTab('workshop',this)"><span class="ico">🔧</span>РАЗВИТИЕ</button>
+ <button class="tab" data-tab="company" onclick="showTab('company',this)"><span class="ico">📊</span>КОМПАНИЯ</button>
+ </div></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-back" id="modalBack" onclick="if(event.target===this)closeModal()"><div class="modal" id="modal"><h3 id="modalTitle"></h3><div id="modalBody"></div><div class="modal-actions" id="modalActions"></div></div></div>
 <script>
+'use strict';
 const $=id=>document.getElementById(id);
-const fmt=n=>'₽ '+Math.floor(n).toLocaleString('ru-RU');
-const carTypes=[
- {name:'Lada Samara',emoji:'🚙',price:4800,repair:1300,value:7900,desc:'Простая машина, отличный первый проект.'},
- {name:'Toyota Corolla',emoji:'🚗',price:9200,repair:2100,value:14500,desc:'Надёжная и востребованная модель.'},
- {name:'BMW E36',emoji:'🏎️',price:15500,repair:3900,value:23800,desc:'Любимец энтузиастов. Хорошая маржа.'},
- {name:'Mercedes W124',emoji:'🚘',price:22000,repair:5200,value:33500,desc:'Классика, которая держит цену.'},
- {name:'Porsche 944',emoji:'🏎️',price:39000,repair:8500,value:59000,desc:'Редкая находка для опытного мастера.'}
+const money=n=>'₽ '+Math.floor(n).toLocaleString('ru-RU');
+const weekdays=['ПОНЕДЕЛЬНИК','ВТОРНИК','СРЕДА','ЧЕТВЕРГ','ПЯТНИЦА','СУББОТА','ВОСКРЕСЕНЬЕ'];
+const SAVE_KEY='garageEmpireSave_v2';
+const CATALOG=[
+ {id:'samara',name:'Lada Samara',emoji:'🚙',price:5200,repair:1450,value:8700,tier:1,desc:'Недорогая машина. Хороший старт для перепродажи.'},
+ {id:'corolla',name:'Toyota Corolla',emoji:'🚗',price:9900,repair:2250,value:15800,tier:1,desc:'Надёжная модель с постоянным спросом.'},
+ {id:'golf',name:'Volkswagen Golf',emoji:'🚘',price:13500,repair:3200,value:21200,tier:2,desc:'Практичный автомобиль для городской жизни.'},
+ {id:'e36',name:'BMW E36',emoji:'🏎️',price:17200,repair:4300,value:27800,tier:2,desc:'Культовая модель с хорошим потенциалом.'},
+ {id:'w124',name:'Mercedes W124',emoji:'🚖',price:24500,repair:5700,value:38600,tier:3,desc:'Классика, которая сохраняет ценность.'},
+ {id:'944',name:'Porsche 944',emoji:'🏁',price:43000,repair:9600,value:66500,tier:4,desc:'Редкая находка для опытного дилера.'},
+ {id:'m3',name:'BMW M3',emoji:'🏎️',price:68000,repair:14500,value:104000,tier:5,desc:'Высокий риск, высокая потенциальная прибыль.'}
 ];
-const upgradeDefs=[
- {id:'tools',name:'Профессиональный инструмент',emoji:'🛠️',desc:'+15% к оплате заказов',cost:3500,max:5},
- {id:'lift',name:'Подъёмник',emoji:'🔩',desc:'Открывает второе рабочее место',cost:7000,max:1},
- {id:'paint',name:'Покрасочная камера',emoji:'🎨',desc:'+20% к прибыли с продажи машин',cost:9500,max:3},
- {id:'office',name:'Уютная приёмная',emoji:'🛋️',desc:'Больше клиентов каждый день',cost:5500,max:3},
- {id:'scanner',name:'Компьютерный сканер',emoji:'💻',desc:'Снижает стоимость ремонта на 10%',cost:6000,max:3},
- {id:'brand',name:'Фирменный стиль',emoji:'⭐',desc:'Ускоряет рост репутации',cost:11000,max:3}
+const UPGRADES=[
+ {id:'tools',name:'Проф. инструмент',emoji:'🛠️',desc:'+12% к оплате заказов за уровень.',base:4200,max:5},
+ {id:'lift',name:'Подъёмник',emoji:'🔩',desc:'+1 место для автомобиля на стоянке.',base:7800,max:3},
+ {id:'paint',name:'Покрасочная камера',emoji:'🎨',desc:'+8% к цене продажи машин за уровень.',base:10500,max:5},
+ {id:'scanner',name:'Диагностический сканер',emoji:'💻',desc:'Снижает стоимость ремонта на 10% за уровень.',base:6900,max:4},
+ {id:'marketing',name:'Маркетинг',emoji:'📈',desc:'Больше заказов и клиентов каждый день.',base:6200,max:3},
+ {id:'showroom',name:'Шоурум',emoji:'🏢',desc:'+5% к репутации и цене продажи за уровень.',base:14500,max:4}
 ];
-let S={money:12000,day:1,rep:1,xp:0,level:1,done:0,earned:0,bought:0,sold:0,diag:0,ads:0,up:{},staff:0,cars:[],jobsDone:0,jobSet:0};
-let jobs=[];
-function load(){try{let x=JSON.parse(localStorage.getItem('garageEmpireSave'));if(x&&x.money!==undefined)S={...S,...x};}catch(e){}}
-function saveGame(){S.jobs=jobs;localStorage.setItem('garageEmpireSave',JSON.stringify(S));toast('Прогресс сохранён');}
-function toast(t){let el=$('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)}
-function xp(n){S.xp+=n;while(S.xp>=S.level*100){S.xp-=S.level*100;S.level++;S.rep+=.2;toast('Новый уровень! Уровень '+S.level)}} 
-function initJobs(){let count=Math.min(5,3+(S.up.office||0));jobs=[];for(let i=0;i<count;i++){let names=['Замена масла','Тормозная система','Шум в подвеске','Подготовка к продаже','Проверка двигателя'];let pay=[850,1450,1900,2300,2800][i%5]+S.level*110;let cost=[180,420,650,800,1100][i%5];jobs.push({id:i,name:names[(i+S.day)%5],pay:pay+Math.floor(Math.random()*250),cost,done:false,desc:['Быстрая работа для постоянного клиента.','Клиент ждёт качественного ремонта.','Нужно найти и устранить неисправность.','Подготовь автомобиль к продаже.','Сложная диагностика и ремонт.'][i%5]})}}
-function render(){
- $('money').textContent=fmt(S.money);$('rep').textContent='★ '+S.rep.toFixed(1);$('xp').textContent='Уровень '+S.level+' · '+S.xp+' XP';$('level').textContent='УРОВЕНЬ '+S.level;
- $('xpText').textContent=S.xp+' / '+(S.level*100)+' XP';$('xpBar').style.width=(S.xp/(S.level*100)*100)+'%';
- $('day').textContent='ДЕНЬ '+S.day+' · '+['ПОНЕДЕЛЬНИК','ВТОРНИК','СРЕДА','ЧЕТВЕРГ','ПЯТНИЦА','СУББОТА','ВОСКРЕСЕНЬЕ'][(S.day-1)%7];
- $('garageInfo').textContent=(1+(S.up.lift||0))+' рабочее место · '+S.cars.length+' машин';
- $('income').textContent='Всего заработано: '+fmt(S.earned);
- $('jobsLeft').textContent=jobs.filter(j=>!j.done).length+' доступны';
- $('jobs').innerHTML=jobs.map((j,i)=>`<div class="card"><div class="job"><div class="caricon">🔧</div><div class="jobmain"><b>${j.name}</b><small>${j.desc}<br>Расходники: ${fmt(j.cost)}</small></div><div class="reward">+${fmt(j.pay)}<small>${j.done?'Выполнено':'Оплата'}</small></div></div><button class="action ${j.done?'secondary':'green'}" ${j.done||S.money<j.cost?'disabled':''} onclick="doJob(${i})">${j.done?'ВЫПОЛНЕНО':S.money<j.cost?'НЕ ХВАТАЕТ СРЕДСТВ':'ВЫПОЛНИТЬ ЗАКАЗ'}</button></div>`).join('');
- $('marketCars').innerHTML=carTypes.map((c,i)=>{let cost=Math.round(c.price*(1+Math.max(0,S.level-1)*.07));return `<div class="card"><div class="job"><div class="caricon">${c.emoji}</div><div class="jobmain"><b>${c.name}</b><small>${c.desc}<br>Ремонт: ${fmt(c.repair)}</small></div><div class="reward">${fmt(cost)}<small>Покупка</small></div></div><button class="action" ${S.money<cost||S.cars.length>=2+Math.floor(S.level/3)?'disabled':''} onclick="buyCar(${i},${cost})">КУПИТЬ АВТОМОБИЛЬ</button></div>`}).join('');
- $('ownedCount').textContent=S.cars.length+' машин';
- $('ownedCars').innerHTML=S.cars.length?S.cars.map((c,i)=>`<div class="card"><div class="job"><div class="caricon">${c.emoji}</div><div class="jobmain"><b>${c.name}</b><small>${c.fixed?'Отремонтирована · готова к продаже':'Требуется ремонт · '+fmt(c.repairCost)}</small></div><div class="reward">${fmt(c.value)}<small>Цена рынка</small></div></div><button class="action ${c.fixed?'green':'secondary'}" onclick="${c.fixed?'sellCar('+i+')':'repairCar('+i+')'}" ${!c.fixed&&S.money<c.repairCost?'disabled':''}>${c.fixed?'ПРОДАТЬ ЗА '+fmt(c.value):'ОТРЕМОНТИРОВАТЬ · '+fmt(c.repairCost)}</button></div>`).join(''):'<div class="card empty">Пока пусто. Купи первую машину на рынке, приведи её в порядок и продай с прибылью.</div>';
- $('upgrades').innerHTML=upgradeDefs.map(u=>{let n=S.up[u.id]||0,cost=Math.round(u.cost*Math.pow(1.7,n));return `<div class="upgrade"><div class="emoji">${u.emoji}</div><b>${u.name} ${n?'<span style="color:var(--gold)">Lv.'+n+'</span>':''}</b><small>${u.desc}</small><button onclick="upgrade('${u.id}',${cost})" ${n>=u.max||S.money<cost?'disabled':''}>${n>=u.max?'МАКСИМУМ':'УЛУЧШИТЬ · '+fmt(cost)}</button></div>`}).join('');
- $('staff').innerHTML=`<div class="card"><div class="job"><div class="caricon">👨‍🔧</div><div class="jobmain"><b>Механик ${S.staff?'нанят':'не нанят'}</b><small>${S.staff?'Приносит ₽ 650 в конце каждого игрового дня.':'Нанять механика — пассивный доход каждый день.'}</small></div><div class="reward">${S.staff?'АКТИВЕН':fmt(8500)}</div></div><button class="action" onclick="hire()" ${S.staff||S.money<8500?'disabled':''}>${S.staff?'МЕХАНИК НАНЯТ':'НАНЯТЬ МЕХАНИКА'}</button></div>`;
- $('stats').innerHTML=[['Игровой день',S.day],['Выполнено заказов',S.jobsDone],['Автомобилей куплено',S.bought],['Автомобилей продано',S.sold],['Диагностик проведено',S.diag],['Рекламных кампаний',S.ads],['Общий заработок',fmt(S.earned)]].map(x=>`<div class="listrow"><b>${x[0]}</b><span class="pill">${x[1]}</span></div>`).join('');
- let ach=[['Первый заказ',S.jobsDone>=1],['Первый автомобиль',S.bought>=1],['Первый заработок ₽ 10 000',S.earned>=10000],['Свой механик',S.staff>=1],['Автодилер',S.sold>=5],['Уровень 5',S.level>=5]];
- $('achievements').innerHTML=ach.map(a=>`<div class="listrow"><b>${a[1]?'🏆':'🔒'} ${a[0]}</b><span class="pill">${a[1]?'ОТКРЫТО':'В ПРОЦЕССЕ'}</span></div>`).join('');
+const DEFAULT={version:2,cash:25000,day:1,rep:1,xp:0,level:1,earned:0,spent:0,jobsDone:0,carsBought:0,carsSold:0,diagnoses:0,ads:0,upgrades:{},cars:[],staff:0,jobList:[],market:[],goalDone:false,goalProgress:0,history:[],claimedDays:[],introSeen:false};
+let G=structuredClone(DEFAULT),toastTimer=null;
+function clone(x){return JSON.parse(JSON.stringify(x))}
+function safeNumber(n,d=0){return Number.isFinite(Number(n))?Math.max(0,Number(n)):d}
+function normalize(raw){raw=raw||{};if(raw.cash===undefined&&raw.money!==undefined){raw={...raw,cash:raw.money,carsBought:raw.bought||0,carsSold:raw.sold||0,diagnoses:raw.diag||0,upgrades:raw.up||{},history:[],claimedDays:[]};if(Array.isArray(raw.cars))raw.cars=raw.cars.map((c,i)=>({...c,uid:c.uid||('legacy_'+i),condition:c.condition|| (c.fixed?100:55),price:c.price||0}));}let x={...clone(DEFAULT),...raw};x.version=2;x.cash=safeNumber(x.cash,25000);x.day=Math.max(1,Math.floor(safeNumber(x.day,1)));x.rep=Math.max(1,safeNumber(x.rep,1));x.xp=safeNumber(x.xp);x.level=Math.max(1,Math.floor(safeNumber(x.level,1)));x.earned=safeNumber(x.earned);x.spent=safeNumber(x.spent);x.jobsDone=safeNumber(x.jobsDone);x.carsBought=safeNumber(x.carsBought);x.carsSold=safeNumber(x.carsSold);x.diagnoses=safeNumber(x.diagnoses);x.ads=safeNumber(x.ads);x.staff=Math.min(3,Math.floor(safeNumber(x.staff)));x.upgrades=x.upgrades&&typeof x.upgrades==='object'?x.upgrades:{};x.cars=Array.isArray(x.cars)?x.cars.filter(c=>c&&typeof c.name==='string').slice(0,20):[];x.history=Array.isArray(x.history)?x.history.slice(-30):[];x.claimedDays=Array.isArray(x.claimedDays)?x.claimedDays:[];x.jobList=Array.isArray(x.jobList)?x.jobList:[];x.market=Array.isArray(x.market)?x.market:[];return x}
+function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(G));return true}catch(e){toast('Не удалось сохранить. Освободи место в браузере.');return false}}
+function load(){try{let raw=localStorage.getItem(SAVE_KEY);if(raw)G=normalize(JSON.parse(raw));else{let old=localStorage.getItem('garageEmpireSave');if(old)G=normalize(JSON.parse(old));}}catch(e){G=clone(DEFAULT);toast('Сохранение повреждено. Создана новая игра.')}if(!G.jobList.length)makeJobs();if(!G.market.length)makeMarket();save()}
+function log(text,delta=0){G.history.unshift({day:G.day,text,delta});G.history=G.history.slice(0,30)}
+function notify(text){const el=$('toast');el.textContent=text;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2100)}
+function gainXP(n){G.xp+=n;let leveled=false;while(G.xp>=G.level*100){G.xp-=G.level*100;G.level++;G.rep+=.12;leveled=true}if(leveled)notify('Новый уровень компании: '+G.level+'!')}
+function upgradeLevel(id){return Math.floor(safeNumber(G.upgrades[id]))}
+function capacity(){return 2+upgradeLevel('lift')+Math.floor((G.level-1)/3)}
+function makeJobs(){let base=[['Замена масла','🛢️','Быстрая услуга для постоянного клиента.',180,900,20],['Тормозная система','🛞','Проверь колодки и восстанови тормоза.',420,1550,30],['Шум в подвеске','🔧','Найди источник стука и устрани неисправность.',650,2050,35],['Подготовка к продаже','✨','Приведи автомобиль клиента в порядок.',780,2450,40],['Диагностика двигателя','⚙️','Проведи полную компьютерную диагностику.',980,2900,45],['Электрика','🔋','Найди неисправность в электрической системе.',520,1800,32],['Шиномонтаж','🛞','Сезонная работа с хорошей оплатой.',300,1300,24]];let count=Math.min(6,3+upgradeLevel('marketing'));G.jobList=Array.from({length:count},(_,i)=>{let b=base[(G.day*3+i*2)%base.length];let scale=1+(G.level-1)*.12;return{id:'d'+G.day+'_'+i,name:b[0],emoji:b[1],desc:b[2],cost:Math.round(b[3]*scale),pay:Math.round(b[4]*scale),xp:b[5],done:false}});G.goalDone=false;G.goalProgress=0}
+function makeMarket(){let pool=CATALOG.filter(c=>c.tier<=Math.min(5,1+Math.floor((G.level-1)/2)));let seed=G.day*17+G.level*11;G.market=pool.map((c,i)=>({...c,listingId:'m'+G.day+'_'+i,price:Math.round(c.price*(.88+((seed+i*13)%25)/100)),repairCost:Math.round(c.repair*(.9+((seed+i*7)%25)/100)),value:Math.round(c.value*(.94+((seed+i*5)%18)/100))})).sort((a,b)=>a.tier-b.tier).slice(0,Math.min(4,2+Math.floor(G.level/2)))}
+function addCash(n,earned=true){G.cash=Math.max(0,G.cash+n);if(earned&&n>0)G.earned+=n;if(n<0)G.spent+=-n}
+function finishJob(i){let j=G.jobList[i];if(!j||j.done)return;if(G.cash<j.cost){notify('Не хватает денег на расходники');return}addCash(-j.cost,false);let pay=Math.round(j.pay*(1+upgradeLevel('tools')*.12));addCash(pay);j.done=true;G.jobsDone++;G.rep+=.025+upgradeLevel('showroom')*.006;gainXP(j.xp);G.goalProgress++;log('Выполнен заказ: '+j.name,pay-j.cost);if(G.goalProgress>=3)completeGoal();save();render();notify('Заказ закрыт · '+money(pay-j.cost)+' чистыми')}
+function completeGoal(){if(G.goalDone)return;G.goalDone=true;let bonus=1800+G.level*180;addCash(bonus);gainXP(35);G.rep+=.04;log('Ежедневный план выполнен',bonus);notify('План дня выполнен! Бонус '+money(bonus))}
+function buyCar(id){let c=G.market.find(x=>x.listingId===id);if(!c)return;if(G.cars.length>=capacity()){notify('Нет свободного места на стоянке');return}if(G.cash<c.price){notify('Недостаточно средств');return}addCash(-c.price,false);G.cars.push({uid:'c'+Date.now()+Math.random().toString(16).slice(2,6),name:c.name,emoji:c.emoji,price:c.price,repairCost:Math.round(c.repairCost*(1-upgradeLevel('scanner')*.1)),value:Math.round(c.value*(1+upgradeLevel('paint')*.08)),fixed:false,condition:Math.max(35,Math.round(100-c.repairCost/c.value*100)),boughtDay:G.day});G.carsBought++;gainXP(18);log('Куплен автомобиль: '+c.name,-c.price);save();render();notify('Автомобиль добавлен на стоянку')}
+function repairCar(uid){let c=G.cars.find(x=>x.uid===uid);if(!c||c.fixed)return;if(G.cash<c.repairCost){notify('Не хватает денег на ремонт');return}addCash(-c.repairCost,false);c.fixed=true;c.condition=100;c.value=Math.round(c.value*(1+upgradeLevel('paint')*.08));gainXP(32);G.rep+=.025;log('Отремонтирован '+c.name,-c.repairCost);save();render();notify('Машина полностью восстановлена')}
+function sellCar(uid){let i=G.cars.findIndex(x=>x.uid===uid);if(i<0)return;let c=G.cars[i];if(!c.fixed){notify('Сначала отремонтируй автомобиль');return}let bonus=1+Math.min(.2,(G.rep-1)*.012)+upgradeLevel('showroom')*.05;let price=Math.round(c.value*bonus);addCash(price);G.carsSold++;G.rep+=.07;gainXP(48);log('Продан автомобиль: '+c.name,price);G.cars.splice(i,1);save();render();notify('Продано за '+money(price))}
+function buyUpgrade(id){let u=UPGRADES.find(x=>x.id===id);if(!u)return;let lvl=upgradeLevel(id);if(lvl>=u.max)return;let cost=Math.round(u.base*Math.pow(1.62,lvl));if(G.cash<cost){notify('Недостаточно денег');return}addCash(-cost,false);G.upgrades[id]=lvl+1;gainXP(22);log('Улучшение: '+u.name,-cost);save();render();notify('Улучшение приобретено · уровень '+(lvl+1))}
+function hireStaff(){if(G.staff>=3)return;let cost=[8500,16000,29000][G.staff];if(G.cash<cost){notify('Недостаточно денег');return}addCash(-cost,false);G.staff++;gainXP(25);log('Нанят механик',-cost);save();render();notify('Новый сотрудник в команде')}
+function diagnose(){let cost=450;if(G.cash<cost){notify('Недостаточно денег');return}let income=Math.round((1120+G.level*100)*(1+upgradeLevel('tools')*.05));addCash(income-cost);G.diagnoses++;gainXP(12);log('Экспресс-диагностика',income-cost);save();render();notify('Диагностика завершена · +'+money(income-cost))}
+function advertise(){let cost=900;if(G.cash<cost){notify('Недостаточно денег');return}addCash(-cost,false);G.ads++;G.rep+=.035;let bonus=1+upgradeLevel('marketing');let base=['Новый клиент','Срочная диагностика','Мелкий ремонт'];for(let i=0;i<bonus;i++)G.jobList.push({id:'ad'+G.day+'_'+G.ads+'_'+i,name:base[(G.ads+i)%base.length],emoji:'📨',desc:'Клиент пришёл после рекламной кампании.',cost:260+G.level*35,pay:1700+G.level*160,xp:24,done:false});gainXP(14);log('Рекламная кампания',-cost);save();render();notify('Реклама привела новых клиентов')}
+function nextDay(){let unfinished=G.jobList.filter(j=>!j.done).length;let wages=G.staff*420;let rent=900+upgradeLevel('lift')*140+upgradeLevel('paint')*100;let passive=G.staff*820;let net=passive-wages-rent;G.cash=Math.max(0,G.cash+net);if(net>0)G.earned+=net;else G.spent+=-net;G.day++;G.claimedDays.push(G.day);makeJobs();makeMarket();log('Начался новый рабочий день',net);save();render();showModal('Новый рабочий день',`<p>День ${G.day}. Мастерская открыта, на рынке появились новые автомобили.</p><div class="listrow"><b>Доход команды</b><span class="pill">+${money(passive)}</span></div><div class="listrow"><b>Зарплата</b><span class="pill">−${money(wages)}</span></div><div class="listrow"><b>Содержание гаража</b><span class="pill">−${money(rent)}</span></div><div class="listrow"><b>Итог дня</b><span class="pill">${net>=0?'+':''}${money(net)}</span></div>${unfinished?`<p>Не выполнено заказов: ${unfinished}. Они больше не доступны.</p>`:''}`,[{label:'НАЧАТЬ РАБОТУ',fn:closeModal,style:'good'}])}
+function render(){ $('cash').textContent=money(G.cash);$('cashHint').textContent='Заработано всего: '+money(G.earned);$('rep').textContent='★ '+G.rep.toFixed(1);$('levelText').textContent='Уровень '+G.level+' · '+G.xp+' XP';$('levelPill').textContent='УРОВЕНЬ '+G.level;$('dayChip').textContent='ДЕНЬ '+G.day+' · '+weekdays[(G.day-1)%7];$('garageMeta').textContent=(1+upgradeLevel('lift'))+' подъёмника · '+G.cars.length+' / '+capacity()+' машин';$('xpMeta').textContent=G.xp+' / '+(G.level*100)+' XP';$('xpBar').style.width=Math.min(100,G.xp/(G.level*100)*100)+'%';
+ $('jobsMeta').textContent=G.jobList.filter(j=>!j.done).length+' активных';$('jobsList').innerHTML=G.jobList.length?G.jobList.map((j,i)=>`<article class="card"><div class="job-row"><div class="tile-icon">${j.emoji||'🔧'}</div><div class="item-main"><b>${j.name}</b><small>${j.desc}<br>Расходники: ${money(j.cost)} · Награда: ${j.xp} XP</small></div><div class="amount">+${money(Math.round(j.pay*(1+upgradeLevel('tools')*.12)))}<small>${j.done?'ЗАКРЫТ':'ОПЛАТА'}</small></div></div><button class="btn ${j.done?'secondary':'good'}" ${j.done||G.cash<j.cost?'disabled':''} onclick="finishJob(${i})">${j.done?'ЗАКАЗ ВЫПОЛНЕН':G.cash<j.cost?'НЕ ХВАТАЕТ СРЕДСТВ':'ВЫПОЛНИТЬ ЗАКАЗ'}</button></article>`).join(''):'<div class="card empty">На сегодня заказов нет. Перейди к следующему дню.</div>';
+ $('diagnoseBtn').disabled=G.cash<450;$('adBtn').disabled=G.cash<900;
+ $('dailyGoal').innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:11px">Выполни 3 заказа</b><span class="pill">${G.goalDone?'ЗАВЕРШЕНО':Math.min(3,G.goalProgress)+' / 3'}</span></div><div class="progress"><i style="width:${G.goalDone?100:Math.min(100,G.goalProgress/3*100)}%"></i></div><p style="font-size:9px;color:var(--muted);margin:8px 0 0">Награда: деньги, опыт и репутация. Бонус начисляется автоматически.</p><button class="btn secondary" onclick="nextDay()">ЗАВЕРШИТЬ ДЕНЬ И ПЕРЕЙТИ К СЛЕДУЮЩЕМУ</button>`;
+ $('marketList').innerHTML=G.market.length?G.market.map(c=>`<article class="card"><div class="car-row"><div class="tile-icon">${c.emoji}</div><div class="item-main"><b>${c.name}</b><small>${c.desc}<br>Оценка после ремонта: ${money(c.value)} · Ремонт: ${money(c.repairCost)}</small></div><div class="amount">${money(c.price)}<small>ЦЕНА</small></div></div><button class="btn" onclick="buyCar('${c.listingId}')" ${G.cash<c.price||G.cars.length>=capacity()?'disabled':''}>${G.cars.length>=capacity()?'НЕТ МЕСТА':G.cash<c.price?'НЕ ХВАТАЕТ ДЕНЕГ':'КУПИТЬ АВТОМОБИЛЬ'}</button></article>`).join(''):'<div class="card empty">Новые предложения появятся завтра.</div>';
+ $('ownedMeta').textContent=G.cars.length+' / '+capacity()+' автомобилей';$('ownedList').innerHTML=G.cars.length?G.cars.map(c=>`<article class="card"><div class="car-row"><div class="tile-icon">${c.emoji}</div><div class="item-main"><b>${c.name}</b><small>${c.fixed?'Полностью восстановлен · готов к продаже':'Нужно восстановление · '+money(c.repairCost)}<br>Состояние: ${c.condition}%</small></div><div class="amount">${money(c.value)}<small>ОЦЕНКА</small></div></div><button class="btn ${c.fixed?'good':'secondary'}" onclick="${c.fixed?`sellCar('${c.uid}')`:`repairCar('${c.uid}')`}" ${!c.fixed&&G.cash<c.repairCost?'disabled':''}>${c.fixed?'ПРОДАТЬ АВТОМОБИЛЬ':`ВОССТАНОВИТЬ · ${money(c.repairCost)}`}</button></article>`).join(''):'<div class="card empty">Стоянка пока свободна. Найди выгодный автомобиль на рынке и начни свой первый проект.</div>';
+ $('upgradeList').innerHTML=UPGRADES.map(u=>{let lvl=upgradeLevel(u.id),cost=Math.round(u.base*Math.pow(1.62,lvl));return `<div class="mini-card"><div class="emoji">${u.emoji}</div><b>${u.name} <span style="color:var(--gold)">${lvl?`Lv.${lvl}`:''}</span></b><small>${u.desc}</small><button onclick="buyUpgrade('${u.id}')" ${lvl>=u.max||G.cash<cost?'disabled':''}>${lvl>=u.max?'МАКСИМУМ':`УЛУЧШИТЬ · ${money(cost)}`}</button></div>`}).join('');
+ let staffCost=[8500,16000,29000][G.staff];$('staffList').innerHTML=`<div class="card"><div class="job-row"><div class="tile-icon">👨‍🔧</div><div class="item-main"><b>Команда механиков · ${G.staff}/3</b><small>Каждый механик приносит ₽ 820 и получает ₽ 420 зарплаты за игровой день. Содержание гаража оплачивается отдельно.</small></div><div class="amount">${G.staff===3?'МАКС':money(staffCost)}<small>НАЙМ</small></div></div><button class="btn" onclick="hireStaff()" ${G.staff>=3||G.cash<staffCost?'disabled':''}>${G.staff>=3?'КОМАНДА УКОМПЛЕКТОВАНА':'НАНЯТЬ МЕХАНИКА'}</button></div>`;
+ const stats=[['Игровой день',G.day],['Уровень компании',G.level],['Выполнено заказов',G.jobsDone],['Куплено автомобилей',G.carsBought],['Продано автомобилей',G.carsSold],['Проведено диагностик',G.diagnoses],['Рекламных кампаний',G.ads],['Общий доход',money(G.earned)],['Общие расходы',money(G.spent)],['Текущий баланс',money(G.cash)]];$('statsList').innerHTML=stats.map(x=>`<div class="listrow"><b>${x[0]}</b><span class="pill">${x[1]}</span></div>`).join('');
+ const achievements=[['Первый заказ','Выполни первый заказ.',G.jobsDone>=1],['Первый автомобиль','Купи первый автомобиль.',G.carsBought>=1],['Первый миллионер','Заработай ₽ 100 000.',G.earned>=100000],['Уверенный старт','Достигни 3-го уровня.',G.level>=3],['Автодилер','Продай 5 автомобилей.',G.carsSold>=5],['Сильная команда','Найми трёх механиков.',G.staff>=3],['Мастерская мечты','Прокачай любое улучшение до максимума.',UPGRADES.some(u=>upgradeLevel(u.id)>=u.max)],['Репутация говорит','Достигни 5.0 репутации.',G.rep>=5]];$('achievementCount').textContent=achievements.filter(a=>a[2]).length+' / '+achievements.length+' открыто';$('achievementList').innerHTML=achievements.map(a=>`<div class="achievement"><span class="medal">${a[2]?'🏆':'🔒'}</span><div><b>${a[0]}</b><small>${a[1]}</small></div><span class="pill" style="margin-left:auto">${a[2]?'ОТКРЫТО':'ЗАКРЫТО'}</span></div>`).join('');
 }
-function doJob(i){let j=jobs[i];if(!j||j.done||S.money<j.cost)return;S.money-=j.cost;let pay=Math.round(j.pay*(1+(S.up.tools||0)*.15));S.money+=pay;S.earned+=pay;S.jobsDone++;j.done=true;xp(30);S.rep+=.03;S.done++;if(jobs.every(x=>x.done))nextDay();saveSilent();render();toast('Заказ выполнен! +'+fmt(pay))}
-function nextDay(){S.day++;if(S.staff){S.money+=650;S.earned+=650}initJobs();S.jobs=jobs;toast('Начался новый рабочий день')}
-function buyCar(i,cost){let c=carTypes[i];if(S.money<cost||S.cars.length>=2+Math.floor(S.level/3))return;S.money-=cost;S.cars.push({name:c.name,emoji:c.emoji,repairCost:Math.round(c.repair*(1-(S.up.scanner||0)*.1)),value:Math.round(c.value*(1+(S.up.paint||0)*.2)),fixed:false});S.bought++;xp(15);saveSilent();render();toast('Автомобиль куплен')}
-function repairCar(i){let c=S.cars[i];if(!c||c.fixed||S.money<c.repairCost)return;S.money-=c.repairCost;c.fixed=true;xp(35);saveSilent();render();toast('Машина отремонтирована')}
-function sellCar(i){let c=S.cars[i];if(!c||!c.fixed)return;let val=Math.round(c.value*(1+Math.min(.25,(S.rep-1)*.025)));S.money+=val;S.earned+=val;S.sold++;S.cars.splice(i,1);xp(45);S.rep+=.08;saveSilent();render();toast('Продано за '+fmt(val))}
-function upgrade(id,cost){if(S.money<cost)return;S.money-=cost;S.up[id]=(S.up[id]||0)+1;xp(20);saveSilent();render();toast('Гараж улучшен')}
-function hire(){if(S.staff||S.money<8500)return;S.money-=8500;S.staff=1;xp(25);saveSilent();render();toast('Механик приступил к работе')}
-function diagnose(){if(S.money<450)return;S.money-=450;let p=950+S.level*90;S.money+=p;S.earned+=p;S.diag++;xp(12);saveSilent();render();toast('Диагностика завершена: +'+fmt(p-450)+' чистыми')}
-function advertise(){if(S.money<900)return;S.money-=900;S.ads++;S.rep+=.04;xp(15);jobs.push({id:jobs.length,name:'Новый клиент',pay:1900+S.level*120,cost:300,done:false,desc:'Клиент пришёл после рекламы.'});saveSilent();render();toast('Реклама привлекла нового клиента')}
-function saveSilent(){S.jobs=jobs;localStorage.setItem('garageEmpireSave',JSON.stringify(S))}
-function tab(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');render()}
-function resetGame(){if(confirm('Удалить весь прогресс и начать заново?')){localStorage.removeItem('garageEmpireSave');S={money:12000,day:1,rep:1,xp:0,level:1,done:0,earned:0,bought:0,sold:0,diag:0,ads:0,up:{},staff:0,cars:[],jobsDone:0};initJobs();render();toast('Новая игра началась')}}
-load();if(Array.isArray(S.jobs)&&S.jobs.length){jobs=S.jobs}else{initJobs()}render();
+function showTab(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');render();window.scrollTo({top:0,behavior:'smooth'})}
+function showModal(title,body,actions=[]){$('modalTitle').textContent=title;$('modalBody').innerHTML=body;$('modalActions').innerHTML='';actions.forEach(a=>{let b=document.createElement('button');b.className='btn '+(a.style||'secondary');b.textContent=a.label;b.onclick=a.fn;$('modalActions').appendChild(b)});$('modalBack').classList.add('show')}
+function closeModal(){$('modalBack').classList.remove('show')}
+function exportSave(){let blob=new Blob([JSON.stringify(G,null,2)],{type:'application/json'});let url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='garage-empire-save.json';a.click();URL.revokeObjectURL(url);notify('Резервная копия сохранена')}
+function importSave(e){let file=e.target.files&&e.target.files[0];if(!file)return;let reader=new FileReader();reader.onload=()=>{try{let data=normalize(JSON.parse(reader.result));if(!data.version)throw Error();G=data;save();render();notify('Сохранение импортировано')}catch(err){notify('Файл сохранения не распознан')}e.target.value=''};reader.readAsText(file)}
+function resetGame(){showModal('Сбросить весь прогресс?','<p>Все деньги, автомобили, улучшения и достижения будут удалены. Это действие нельзя отменить. Перед сбросом можно экспортировать сохранение.</p>',[{label:'ОТМЕНА',fn:closeModal},{label:'УДАЛИТЬ ПРОГРЕСС',style:'danger',fn:()=>{localStorage.removeItem(SAVE_KEY);G=clone(DEFAULT);makeJobs();makeMarket();save();render();closeModal();notify('Новая компания создана')}}])}
+function startIntro(){if(G.introSeen)return;G.introSeen=true;save();showModal('Добро пожаловать в Garage Empire','<p>Ты получил небольшую мастерскую и стартовый капитал <strong>₽ 25 000</strong>. Твоя задача — превратить её в успешную автомобильную компанию.</p><div class="listrow"><b>1. Выполняй заказы</b><span class="pill">Доход</span></div><div class="listrow"><b>2. Покупай и восстанавливай машины</b><span class="pill">Прибыль</span></div><div class="listrow"><b>3. Улучшай мастерскую</b><span class="pill">Рост</span></div><div class="listrow"><b>4. Развивай команду</b><span class="pill">Масштаб</span></div><p>Прогресс сохраняется автоматически. Игра полностью бесплатна и работает без рекламы.</p>',[{label:'НАЧАТЬ БИЗНЕС',style:'good',fn:closeModal}])}
+load();render();setTimeout(startIntro,350);
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+window.addEventListener('beforeunload',save);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')save()});
 </script>
 </body></html>
