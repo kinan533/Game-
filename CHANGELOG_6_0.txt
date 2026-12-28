@@ -1,0 +1,30 @@
+GARAGE EMPIRE 6.0
+
+VEHICLE CATALOG
+- Expanded the catalog from 20 to 34 models.
+- Added Lada Priora, VAZ-2107, Nissan Silvia S15, Mazda RX-7 FD, Mitsubishi Lancer Evolution IX, Subaru Impreza WRX STI, Mercedes-Benz GLE W166, Mercedes-Benz G-Class, BMW X5, Toyota Land Cruiser 100, Mercedes-AMG C63, Audi RS7, Lamborghini Huracan and Bugatti Chiron.
+- Added photo URLs for every catalog entry. If a remote photo cannot be loaded, the existing vector fallback is displayed.
+
+LEGENDARY COLLECTION
+- White Mercedes-Benz GLE W166 is a legendary collection vehicle with a gold frame.
+- Rare market listing can appear at higher company levels.
+- Legendary auction has player bids and NPC counter-bids; the amount is charged only when the player wins.
+- Special mission: complete 3 customer jobs and win 2 Drag Racing races to claim a GLE W166.
+- Individual sale of a collection vehicle requires a separate confirmation.
+- Bulk sale now sells only non-collection vehicles and preserves collection entries.
+
+2D DRAG RACING
+- Side-view drag strip and two race distances: 402 m and 804 m.
+- Reaction-based launch: press on green; early launch incurs a false-start penalty.
+- Manual shift timing with RPM window and penalty for poor/no shifts.
+- Adaptive bot power based on selected car and career level.
+- Street, Race and Extreme preparation stages.
+- Shared main garage plus dedicated drag cars.
+- Professional setup sliders for launch RPM, boost, tire pressure, ECU, gear ratios and suspension grip.
+- Career progression, power divisions, rewards and race history.
+- No damage model and no repair bills for drag races.
+
+APP / SAVE
+- New app icon in 180, 192 and 512 px sizes.
+- Service-worker cache updated to 6.0.
+- Save key preserved as garageEmpireSave_v2; new drag and legendary fields are migrated into existing saves.

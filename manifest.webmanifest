@@ -1,13 +1,13 @@
 {
-  "name": "Garage Empire — Автомобильная империя",
-  "short_name": "Garage Empire",
+  "name": "GARAGE EMPIRE 6.0 — Автомобильная империя",
+  "short_name": "GARAGE EMPIRE",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0b1118",
   "theme_color": "#0b1118",
-  "description": "Автомобильный бизнес-симулятор с рисковыми сделками, диагностикой, ремонтом и коллекцией автомобилей.",
+  "description": "Автомобильный бизнес-симулятор с коллекцией и режимом 2D Drag Racing.",
   "icons": [
     {
       "src": "./icon-192.png",

@@ -1,29 +1,43 @@
-GARAGE EMPIRE 5.1 — PHOTO CREDITS
+GARAGE EMPIRE 6.0 — PHOTO CREDITS AND IMAGE SOURCES
 
-All photos below are real photographs hosted by Wikimedia Commons. Images are loaded from Wikimedia's public CDN.
+Photographs are hotlinked from Wikimedia Commons. The exact license and author for each Wikimedia file are shown on its file-description page. If a source file is moved or removed, the game displays its vector fallback. No manufacturer endorsement is implied.
 
-BMW M5 E39 — photo by IFCAR, public domain.
-https://commons.wikimedia.org/wiki/File:BMW_M5_E39.jpg
+Existing premium/exotic photographs:
+- BMW M5 E39 — IFCAR, public domain: https://commons.wikimedia.org/wiki/File:BMW_M5_E39.jpg
+- Mercedes-Benz E55 AMG — Rich7333, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:2004_Mercedes-Benz_E55_AMG_W211_Rear_2.jpg
+- Toyota Supra MK4 — Mathious Ier, CC0 1.0: https://commons.wikimedia.org/wiki/File:Toyota_Supra_mk4.jpg
+- Nissan Skyline R34 GT-R — Alexander Migl, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:1999_Nissan_Skyline_(R34)_GT-R_IMG_4990.jpg
+- Audi RS6 Avant — Luc106, public domain: https://commons.wikimedia.org/wiki/File:Audi_RS6-Avant_Front-view.JPG
+- Porsche 911 GT3 — MrWalkr, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:2021_Porsche_911_GT3_(992).jpg
+- Lamborghini Aventador — Damian Morys, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador.jpg
+- McLaren Senna — Tristan Surtel, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:McLaren_Senna_Shmee150.jpg
 
-Mercedes-Benz E55 AMG — photo by Rich7333, CC BY-SA 4.0.
-https://commons.wikimedia.org/wiki/File:2004_Mercedes-Benz_E55_AMG_W211_Rear_2.jpg
+Additional model photos:
+- Lada Samara: https://commons.wikimedia.org/wiki/File:Lada_Samara_1.5i_5dr_rv.jpg
+- Toyota Corolla E100: https://commons.wikimedia.org/wiki/File:1992_Toyota_Corolla_(E100)_4-door_sedan.jpg
+- Volkswagen Golf Mk4: https://commons.wikimedia.org/wiki/File:Volkswagen-Golf-5door-Mk4.jpg
+- BMW E36: https://commons.wikimedia.org/wiki/File:BMW-E36-sedan.jpg (IFCAR, public domain)
+- Mercedes-Benz W124: https://commons.wikimedia.org/wiki/File:Mercedes-Benz-W124.jpg (IFCAR, public domain)
+- Honda Civic EK: https://commons.wikimedia.org/wiki/File:Honda_Civic_EK_hatch_(20221211).jpg (Ethan Llamas, CC BY-SA 4.0)
+- Mazda MX-5 NA: https://commons.wikimedia.org/wiki/File:Mazda_MX-5_(NA).jpg (CC0 1.0)
+- Porsche 944: https://commons.wikimedia.org/wiki/File:Porsche_944_1X7A7335.jpg
+- BMW M3 E46: https://commons.wikimedia.org/wiki/File:BMW_M3_E46.jpg (Calreyn88, CC BY-SA 4.0)
+- Land Rover Defender 90: https://commons.wikimedia.org/wiki/File:LandRoverDefender90.jpg (dave_7, CC BY 2.0)
+- Mercedes-Benz 190E: https://commons.wikimedia.org/wiki/File:1989_Mercedes-Benz_190E_White_HCC21.jpg
+- Porsche 911 (1975): https://commons.wikimedia.org/wiki/File:1975_Porsche_911.jpg (Calreyn88, CC BY-SA 4.0)
+- Lada Priora: https://commons.wikimedia.org/wiki/File:Lada_priora.jpg (public domain)
+- Nissan Silvia S15: https://commons.wikimedia.org/wiki/File:Nissan_Silvia_S15.jpg (CC0 1.0)
+- Mazda RX-7 FD: https://commons.wikimedia.org/wiki/File:Mazda-RX-7-FD.jpg (IFCAR, public domain)
+- Subaru Impreza WRX STI: https://commons.wikimedia.org/wiki/File:Subaru_Impreza_WRX_STI.JPG (Thomas doerfer, CC BY-SA 3.0)
+- Audi RS7: https://commons.wikimedia.org/wiki/File:Audi_RS7.jpg (Calreyn88, CC BY-SA 4.0)
+- VAZ-2107: https://commons.wikimedia.org/wiki/File:Lada_VAZ_2107.jpg
+- Mitsubishi Lancer Evolution IX: https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_IX_2007.JPG
+- Mercedes-Benz G-Class: https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W463_G_350_CDI.JPG
+- BMW X5 E70: https://commons.wikimedia.org/wiki/File:2010-2011_BMW_X5_(E70)_xDrive35i_wagon_(2011-11-18)_01.jpg
+- Lamborghini Huracan: https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_20150525_7811.jpg
+- Bugatti Chiron: https://commons.wikimedia.org/wiki/File:2018_Bugatti_Chiron_1.jpg
+- White Mercedes-Benz GLE W166: https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE_W166_2_China_2016-04-14.jpg
 
-Toyota Supra MK4 — photo by Mathious Ier, CC0 1.0.
-https://commons.wikimedia.org/wiki/File:Toyota_Supra_mk4.jpg
-
-Nissan Skyline R34 GT-R — photo by Alexander Migl, CC BY-SA 4.0.
-https://commons.wikimedia.org/wiki/File:1999_Nissan_Skyline_(R34)_GT-R_IMG_4990.jpg
-
-Audi RS6 Avant — photo by Luc106, public domain.
-https://commons.wikimedia.org/wiki/File:Audi_RS6-Avant_Front-view.JPG
-
-Porsche 911 GT3 — photo by MrWalkr, CC BY-SA 4.0.
-https://commons.wikimedia.org/wiki/File:2021_Porsche_911_GT3_(992).jpg
-
-Lamborghini Aventador — photo by Damian Morys, CC BY 2.0.
-https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador.jpg
-
-McLaren Senna — photo by Tristan Surtel, CC BY-SA 4.0.
-https://commons.wikimedia.org/wiki/File:McLaren_Senna_Shmee150.jpg
-
-License information and author credits are preserved here. No endorsement by vehicle manufacturers is implied.
+Some newly added models currently use Wikimedia Commons Special:FilePath lookups. Their exact photo file and license should be checked on Commons before redistributing the project outside personal use:
+- Toyota Land Cruiser 100: https://commons.wikimedia.org/wiki/File:1998_Toyota_Land_Cruiser_V8.jpg
+- Mercedes-AMG C63: https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C63_AMG.JPG (Hatsukari715, public domain)
